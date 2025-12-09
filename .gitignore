@@ -1,0 +1,30 @@
+# Файлы, сгенерированные IDE (например, IntelliJ IDEA, VSCode)
+.idea/
+.vscode/
+*.iml
+*.ipr
+*.iws
+
+# Скомпилированные файлы Java
+*.class
+*.jar
+*.war
+*.ear
+
+# Файлы операционных систем
+.DS_Store
+Thumbs.db
+
+# Файлы логов
+*.log
+
+# Папки сборки (Maven, Gradle)
+target/
+build/
+out/
+bin/
+
+# Системные и временные файлы
+*.tmp
+*.temp
+
